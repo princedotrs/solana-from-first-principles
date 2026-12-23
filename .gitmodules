@@ -7,3 +7,6 @@
 [submodule "amm"]
 	path = amm
 	url = https://github.com/princedotrs/amm-anchor.git
+[submodule "staking"]
+	path = staking
+	url = https://github.com/princedotrs/staking_program.git

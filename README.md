@@ -14,6 +14,7 @@ Each lesson lives in its own repo, with a tutorial README and tests. This repo l
 | 2 | **Vault** | PDAs, deriving one PDA from another, signing for a PDA with seeds, closing accounts | [Part 1](https://youtu.be/rQZJF6PGn3M) · [Part 2](https://youtu.be/0FGxIg3DIkw) · [Part 3](https://youtu.be/l_1j12ev598) | [anchor-vault](https://github.com/princedotrs/anchor-vault) |
 | 3 | **Escrow** | SPL tokens held by a PDA, Token-2022, `has_one` checks, atomic swaps, refunds | [Part 1](https://youtu.be/JiSAgNe14oQ) · [Part 2](https://youtu.be/EPobspAcdNo) · [Part 3](https://youtu.be/cx_uz2LmAWs) | [escrow-anchor](https://github.com/princedotrs/escrow-anchor) |
 | 4 | **AMM** | Constant-product math (`x · y = k`), LP tokens, fees, slippage, designing a DEX | [Part 1](https://youtu.be/FwcrPbUakj8) · [Part 2](https://youtu.be/8Bt0a7KWz0o) · [Part 3](https://youtu.be/cqGn0EempdE) · [Part 4](https://youtu.be/rmpYBILLJuU) | [amm-anchor](https://github.com/princedotrs/amm-anchor) |
+| 5 | **Staking** | Staking SOL, SPL tokens and NFTs, freezing NFTs in the user's wallet, flexible and locked lock-ups, minting rewards | | [staking_program](https://github.com/princedotrs/staking_program) |
 
 More lessons are coming; the roadmap video covers what's next.
 
@@ -30,7 +31,7 @@ Already cloned without submodules?
 git submodule update --init
 ```
 
-Then go into any lesson folder (`vault`, `escrow`, `amm`) and follow its README.
+Then go into any lesson folder (`vault`, `escrow`, `amm`, `staking`) and follow its README.
 
 ## What you need
 
